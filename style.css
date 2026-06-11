@@ -1,0 +1,170 @@
+html,body{
+  margin:0 auto;
+  font-family:Arial;
+}
+
+#homebg{
+  background-image: url("NYC_restaurant.webp");
+  background-size: cover;
+}
+
+.container{
+  display:flex;
+  padding:10px;
+}
+.center{
+  justify-content:center;
+  align-items:center;
+}
+
+nav{
+  background-color:burlywood;
+}
+nav a{
+  color:black;
+  padding:10px;
+  flex:1;
+  text-decoration:none;
+  text-align:center;
+}
+nav a:hover{
+  color:white;
+}
+.subbanner{
+  background-color:rgb(200,225,255);
+}
+
+#banner1{
+    background-image:url("NYC_restaurant.webp");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    position:relative;
+    color:white;
+    font-size:400%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display:block;
+    justify-content:center;
+    text-align:center;
+}
+
+#banner2{
+  background-color:brown;
+  color:white;
+}
+
+#footer{
+  background-color:brown;
+  color:white;
+  /*position:fixed;*/
+  left: 0;
+  right: 0;
+  bottom:0px;
+  display:block;
+  justify-content:center;
+  text-align:center;
+  line-height:60%;
+}
+ 
+.card{
+  flex:1;
+  margin:10px;
+  padding:10px;
+  border:1px solid gray;
+  text-align:center;
+}
+
+.highlight{
+  font-style:italic;
+  color:blue;
+}
+.heading{
+  font-weight:bold;
+}
+.button{
+  text-decoration:none;
+  background-color:beige;
+  color:black;
+  border-radius:4px;
+  padding:6px;
+  box-shadow:2px 2px 2px black;
+}
+.button:hover{
+  background-color:cornflowerblue;
+}
+#panel{
+  flex:1;
+  background-color:white;
+}
+.flash{
+  max-width:200px;
+}
+.card img{
+  height:100px;
+}
+#output{
+  flex-wrap:wrap;
+}
+
+#leftPanel{
+  flex:2;
+  background-color:white;
+  
+}
+#rightPanel{
+  flex:3;
+  display:flex;
+  flex-direction:column;
+}
+
+#chart{
+  flex:1;
+  min-height:500px;
+}
+
+#link:hover{
+  color:darkblue;
+}
+
+#link{
+  color:blue;
+  text-decoration:underline 2px;
+}
+
+#text{
+  word-spacing:0.2em;
+  text-align:center;
+  justify-content:center;
+  display:block;
+}
+
+#A{
+  color:rgb(31,119,180);
+  font-weight:bold;
+
+}
+
+#B{
+  color:rgb(255,127,14);
+  font-weight:bold;
+}
+
+#C{
+  color:rgb(44,160,44);
+  font-weight:bold;
+}
+
+#P{
+  color:rgb(214,39,40);
+  font-weight:bold;
+}
+
+#Z{
+  color:rgb(148,103,189);
+  font-weight:bold;
+}
+
+#N{
+  color:rgb(140,86,75);
+  font-weight:bold;
+}

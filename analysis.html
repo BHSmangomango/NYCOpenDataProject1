@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title> NYCOpenDataProject </title>
+    <!-- Import libraries and link files  -->
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <link href="c3.css" rel="stylesheet" type="text/css" />
+    <script src="d3.js"></script>
+    <script src="c3.js"></script>
+    <script src="helper.js"></script>
+    <script src="script.js"></script>
+  </head>
+
+  <body onload="init()">
+    <div id="banner2" class="container center">
+      <h1> New York City Restaurant Inspection Results
+      </h1>
+    </div>
+    
+      <nav class="container">
+      <a href="index.html"> Home </a>
+      <a href="info.html"> Search </a>
+      <a href="analysis.html"> Charts </a>
+    </nav>
+    <div class = "container">
+    <div id = "leftPanel">
+        <!--INFO HERE-->
+        <div class = "card">
+          <h3>Select Chart Type & Input</h3>
+          <select id="chartType" style="width:100px;">
+            <option disabled>Chart Type</option>
+            <option value="bar">Bar</option>
+            <option value="pie">Pie</option>
+          </select>
+          <select id="chartInput" style="width:100px;">
+            <option disabled>Chart Input</option>
+            <option value = "boro">Borough</option>
+            <option value = "grade">Grade</option>
+          </select>
+          <hr>
+          <a class="button" onclick="ChartsSelection()"> Show Chart </a>
+        </div>  
+        <div class = "card">
+          <p id = "A">A = Highest grade</p>
+          <p id = "B">B = Acceptable but more violations than A</p>
+          <p id = "C">C = Lowest letter grade</p>
+          <p id = "P">P = Grade Pending</p>
+          <p id = "Z">Z = Grade Pending/Appeal or administrative status</p>
+          <p id = "N">N = Not Yet Graded / Not Applicable</p>
+        </div>      
+      </div>
+      <div class = "container card" id = "rightPanel">
+        <h1> Restaurant Inspections </h1>
+          <div id="chart" class="container"></div>
+      </div>
+      </div>
+
+    <div id="footer" class="container center">
+      <h3> By ETHAN DUMALAOS and ETHAN ONG</h3>
+      <h3> Using NYC Open Data</h3>
+      <a id = "link" href = "https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j/about_data"><h3>DOHMH New York City Restaurant Inspection Results</h3></a>
+    </div>  
+  </body>
+</html>

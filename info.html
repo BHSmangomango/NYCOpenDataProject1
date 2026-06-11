@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>7.3 Prac Charts(collisions)</title>
+    <!-- Import libraries and link files  -->
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <link href="c3.css" rel="stylesheet" type="text/css" />
+    <script src="c3.js"></script>
+    <script src="d3.js"></script>
+    <script src="helper.js"></script>  
+    <script src="script.js"></script>
+   </head>
+ 
+  <body onload="init()">
+    <div id="banner2" class="container center">
+      <h1> New York City Restaurant Inspection Results
+      </h1>
+    </div>
+      <nav class="container">
+      <a href="index.html"> Home </a>
+      <a href="info.html"> Search </a>
+      <a href="analysis.html"> Analysis </a>
+    </nav>
+       </div>
+    </div>
+    <div class="container">
+      <div id="leftPanel">
+       
+        <div class="card">
+          <h3>SEARCH By Borough</h3>
+          <select id="boro">
+            <option disabled>Select Borough</option>
+            <option>Manhattan</option>
+            <option>Queens</option>
+            <option>Brooklyn</option>
+            <option>Bronx</option>
+            <option>Staten Island</option>
+            </select>
+            <hr></hr>
+          <input type = "button" value = "Search" onclick = "SearchByBorough()" class = "button">
+        </div>
+
+        <div class="card">
+          <h3>SEARCH By Building</h3>
+          <input type="text" id="building" placeholder="Enter Building (#'s)'">
+          <hr></hr>
+          <a class="button" onclick="SearchByBuilding()"> Search </a>
+        </div>
+
+        <div class="card">
+          <h3>SEARCH By Phone Number</h3>
+          <input type="text" id="phone" placeholder="Enter Phone Number">
+          <hr></hr>
+          <a class="button" onclick="SearchByPhone()"> Search </a>
+        </div>
+
+        <div class="card">
+          <h3>SEARCH By ZIP Code</h3>
+          <input type="text" id="zipcode" placeholder="Enter ZIP Code">
+          <hr></hr>
+          <a class="button" onclick="SearchByZipcode()"> Search </a>
+        </div>
+
+        <div class="card">
+          <h3>SEARCH By Grade</h3>
+          <select id="grade">
+            <option disabled>Select Grade</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+            <option>Z</option>
+            <option>P</option>
+            <option>N</option>
+            </select>
+            <hr></hr>
+          <input type = "button" value = "Search" onclick = "SearchByGrade()" class = "button">
+      </div>
+       </div>
+        <div class="card" id="rightPanel">
+          <h1>Restaurant Inspections </h1>
+          <div id="result" class="container"></div>
+          <div id="output" class="container"></div>
+      </div>
+  </body>
+</html>
